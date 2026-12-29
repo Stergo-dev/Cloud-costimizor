@@ -1,8 +1,6 @@
 # Cloud Cost Observability & Optimization Hub (CCOH)
 
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://cloud-cost-optimization-hub.vercel.app/)
-[![GitHub contributors](https://img.shields.io/github/contributors/github.com/Stergo-dev/Cloud-costimizor)](https://github.com/github.com/Stergo-dev/Cloud-costimizor/graphs/contributors)
-[![First Contributions](https://img.shields.io/badge/first--contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
 **Stop cloud cost surprises. One dashboard for AWS, GCP, and Azure.**
 
