@@ -1,9 +1,7 @@
 # Cloud Cost Observability & Optimization Hub (CCOH)
 
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://cloud-cost-optimization-hub.vercel.app/)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![GitHub contributors](https://img.shields.io/github/contributors/oseghalep/cloud-cost-optimization-hub)](https://github.com/oseghalep/cloud-cost-optimization-hub/graphs/contributors)
+[![GitHub contributors](https://img.shields.io/github/contributors/github.com/Stergo-dev/Cloud-costimizor)](https://github.com/github.com/Stergo-dev/Cloud-costimizor/graphs/contributors)
 [![First Contributions](https://img.shields.io/badge/first--contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
 **Stop cloud cost surprises. One dashboard for AWS, GCP, and Azure.**
@@ -21,8 +19,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/oseghalep/cloud-cost-optimization-hub.git
-cd cloud-cost-optimization-hub
+git clone https://github.com/Stergo-dev/Cloud-costimizor.git
+cd Cloud-costimizor
 
 # Copy environment variables
 cp .env.example .env
@@ -70,10 +68,6 @@ make down	Stop all services
 make logs	View container logs
 make test	Run all tests
 
-## 🤝 Contributors Wanted
-🎁 Contributor Incentive
-$25 gift card for the first 50 contributors with a merged PR.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 📄 License
 Apache 2.0
